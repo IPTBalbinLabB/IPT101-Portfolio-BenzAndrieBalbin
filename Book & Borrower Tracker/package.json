@@ -1,0 +1,7 @@
+{
+  "name": "book-and-borrower-tracker",
+  "version": "1.0.0",
+  "description": "Book and borrower tracker ES module activity",
+  "main": "app.js",
+  "type": "module"
+}
